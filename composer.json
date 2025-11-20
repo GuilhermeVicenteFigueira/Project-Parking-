@@ -1,0 +1,15 @@
+{
+    "name": "figue/parking",
+    "autoload": {
+        "psr-4": {
+            "Figue\\Parking\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "GuilhermeVicenteFigueira",
+            "email": "figueira.gui1@gmail.com"
+        }
+    ],
+    "require": {}
+}
